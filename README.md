@@ -1,43 +1,43 @@
-# Relatório de Implementação de Serviços AWS
+# AWS Services Implementation Challenge Report
 
-**Data:** 07 de maio de 2026  
-**Empresa:** Abstergo Industries  
-**Responsável:** Vinicius Walter
+**Date:** May 7, 2026  
+**Company:** Abstergo Industries  
+**Responsible:** Vinicius Walter
 
-## Introdução
+## Project Summary
 
-Este relatório apresenta o processo de implementação de serviços AWS na Abstergo Industries, conduzido por Vinicius Walter. O objetivo do projeto foi selecionar e aplicar 3 serviços da AWS com foco em redução imediata de custos operacionais, promovendo melhor aproveitamento dos recursos em nuvem, maior visibilidade sobre os gastos e aumento da eficiência da infraestrutura.
+This repository documents the successful completion of the AWS Services Implementation Challenge for Abstergo Industries. The main goal was to select and apply three AWS services to immediately reduce operational costs, improve cloud resource utilization, increase cost visibility, and enhance infrastructure efficiency.
 
-## Descrição do Projeto
+## Project Overview
 
-O projeto de implementação foi dividido em 3 etapas, cada uma com objetivos específicos voltados à otimização financeira do ambiente em nuvem.
+The implementation was structured in three stages, each focused on financial optimization of the cloud environment:
 
-### Etapa 1: AWS Cost Explorer
+### Stage 1: AWS Cost Explorer
 
-- **Foco da ferramenta:** Monitoramento e análise de custos em nuvem.
-- **Descrição de caso de uso:** O AWS Cost Explorer foi utilizado para identificar os principais serviços responsáveis pelo consumo financeiro da infraestrutura. A partir dessa análise, tornou-se possível localizar recursos ociosos, ambientes de teste mantidos por tempo superior ao necessário e padrões de uso que geravam desperdício. Com isso, a empresa passou a tomar decisões mais rápidas para contenção de gastos, com base em dados consolidados e visualizações detalhadas.
+- **Purpose:** Cloud cost monitoring and analysis.
+- **Use case:** AWS Cost Explorer was used to identify the main services responsible for infrastructure expenses. This analysis enabled the identification of idle resources, test environments kept longer than necessary, and usage patterns that generated waste. As a result, the company started making faster, data-driven decisions to contain costs, based on consolidated data and detailed visualizations.
 
-### Etapa 2: AWS Compute Optimizer
+### Stage 2: AWS Compute Optimizer
 
-- **Foco da ferramenta:** Recomendação de dimensionamento adequado de recursos computacionais.
-- **Descrição de caso de uso:** O AWS Compute Optimizer foi adotado para analisar métricas de utilização de instâncias e sugerir configurações mais compatíveis com a carga real de trabalho. Esse processo permitiu reduzir casos de superdimensionamento, em que a empresa mantinha recursos acima da necessidade operacional, gerando custos desnecessários. A implementação contribuiu para otimizar o desempenho com melhor relação entre custo e consumo.
+- **Purpose:** Recommendation of proper compute resource sizing.
+- **Use case:** AWS Compute Optimizer was adopted to analyze instance usage metrics and suggest configurations better suited to the actual workload. This process reduced over-provisioning, where resources were maintained above operational needs, generating unnecessary costs. The implementation helped optimize performance with a better cost-to-consumption ratio.
 
-### Etapa 3: Amazon S3 Intelligent-Tiering
+### Stage 3: Amazon S3 Intelligent-Tiering
 
-- **Foco da ferramenta:** Otimização automática de custos de armazenamento.
-- **Descrição de caso de uso:** O Amazon S3 Intelligent-Tiering foi implementado para armazenar arquivos com padrão de acesso variável, como backups, documentos históricos e registros antigos. O serviço realiza movimentação automática entre camadas de armazenamento com base na frequência de acesso aos objetos, reduzindo custos sem exigir gerenciamento manual contínuo. Essa abordagem trouxe economia imediata e maior eficiência na administração do armazenamento corporativo.
+- **Purpose:** Automatic storage cost optimization.
+- **Use case:** Amazon S3 Intelligent-Tiering was implemented to store files with variable access patterns, such as backups, historical documents, and old records. The service automatically moves objects between storage tiers based on access frequency, reducing costs without requiring continuous manual management. This approach brought immediate savings and greater efficiency in corporate storage administration.
 
-## Conclusão
+## Conclusion
 
-A implementação dos serviços AWS na Abstergo Industries tem como resultado esperado maior controle sobre os custos da infraestrutura, redução de desperdícios operacionais, melhor dimensionamento dos recursos computacionais e otimização do armazenamento em nuvem. Em conjunto, essas medidas contribuem para aumentar a eficiência e a produtividade da empresa, além de estabelecer uma base mais sustentável para o crescimento do ambiente tecnológico. Recomenda-se a continuidade do uso das ferramentas implementadas e a avaliação periódica de novas soluções AWS que possam ampliar ainda mais os ganhos operacionais e financeiros.
+The implementation of AWS services at Abstergo Industries resulted in greater control over infrastructure costs, reduced operational waste, better compute resource sizing, and optimized cloud storage. Together, these measures increase company efficiency and productivity, establishing a more sustainable foundation for technological growth. Continued use of the implemented tools and periodic evaluation of new AWS solutions are recommended to further expand operational and financial gains.
 
-## Anexos
+## Attachments
 
-- Relatório de análise de custos obtido no AWS Cost Explorer
-- Recomendações de otimização geradas pelo AWS Compute Optimizer
-- Política de armazenamento aplicada ao Amazon S3 Intelligent-Tiering
-- Planilha comparativa de custos antes e depois da implementação
-- Inventário dos recursos avaliados durante o projeto
+- Cost analysis report from AWS Cost Explorer
+- Optimization recommendations generated by AWS Compute Optimizer
+- Storage policy applied to Amazon S3 Intelligent-Tiering
+- Comparative cost spreadsheet (before and after implementation)
+- Inventory of resources evaluated during the project
 
 ## Assinatura do Responsável pelo Projeto
 
